@@ -490,6 +490,24 @@ html[data-theme="rest"] .navIcon{--ice-icon:#667f9f}
 .headerRight .themePills{flex:none}
 @media(max-width:1150px){.headerRight .themePills{display:none}}
 .streak{border-radius:999px;padding:8px 11px;color:var(--gold);background:var(--badge-bg);font-size:11px;font-weight:800;white-space:nowrap}
+.headerLoginWrap{position:relative;flex:none}
+.headerLogin{border-radius:999px;background:var(--button);color:var(--primary-text);font-size:13px;font-weight:800;padding:9px 16px;white-space:nowrap}
+.headerLogin:hover{background:var(--button-hover)}
+.loginCard{position:absolute;top:calc(100% + 10px);right:0;width:320px;padding:20px;background:var(--card-solid);border:1px solid var(--line-strong);border-radius:16px;box-shadow:var(--shadow);z-index:40;text-align:left}
+.loginCardTitle{font-size:1.05rem;color:var(--ink);padding-right:28px}
+.loginCardSub{font-size:.82rem;color:var(--muted);margin:4px 0 16px}
+.loginCardClose{position:absolute;right:10px;top:10px;width:32px;height:32px;border-radius:10px;background:transparent;color:var(--muted);font-size:1.3rem;line-height:1;display:grid;place-items:center}
+.loginCardClose:hover{background:var(--highlight);color:var(--ink)}
+.loginCardForm{display:flex;flex-direction:column;gap:14px}
+.loginCardForm label{display:flex;flex-direction:column;gap:8px;font-size:.85rem;font-weight:600;color:var(--muted)}
+.loginCardForm input{display:block;width:100%;min-width:0;padding:12px 14px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--ink);font-size:.95rem;line-height:1.5}
+.loginCardForm input::placeholder{color:var(--subtle)}
+.loginPasswordWrap{position:relative;display:block}
+.loginPasswordWrap input{padding-right:76px}
+.loginPasswordToggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);padding:6px 8px;font-size:.78rem}
+.loginCardSubmit{display:block;width:100%}
+.loginCardLinks{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:14px}
+@media(max-width:700px){.loginCard{position:fixed;left:16px;right:16px;top:76px;width:auto;max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);overflow:auto}}
 .content{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,56px) 110px}
 #homeView[hidden],#settingsView[hidden],#trainView[hidden],#memoryView[hidden]{display:none!important}
 .hero{min-height:690px;min-height:max(690px,calc(100svh - 72px));display:grid;grid-template-columns:minmax(0,1.05fr) minmax(310px,.95fr);align-items:center;gap:clamp(10px,3.1vw,42px);padding:55px 0 60px}
